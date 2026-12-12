@@ -1,0 +1,2 @@
+# Fast-food-simulator
+Idk
